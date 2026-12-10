@@ -7,5 +7,6 @@ testinfra_hosts = testinfra.utils.ansible_runner.AnsibleRunner(
 
 
 def test_is_installed(host):
-    pkg = host.package("qemu-system-x86")
+    arch = "arm" if host.system_info.arch in ["aarch64", "arm64"] else "x86"
+    pkg = host.package("qemu-system-" + arch)
     assert pkg.is_installed

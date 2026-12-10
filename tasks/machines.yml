@@ -51,6 +51,7 @@
     - item.changed
     - item.item.1.source is defined
   register: libvirt_machines_rawfile
+  changed_when: true
   ansible.builtin.command: |
     qemu-img convert -O raw {{ item.item.1.source }} {{ item.item.1.source }}-{{ item.item.1.name }}.raw
   args:
@@ -66,6 +67,7 @@
   when:
     - item.changed
     - item.item.item.1.source is defined
+  changed_when: true
   ansible.builtin.command: |
     dd if={{ item.item.item.1.source }}-{{ item.item.item.1.name }}.raw of=/dev/{{ item.item.item.1.group }}/{{ item.item.item.1.name }} bs=4M
   tags:
@@ -121,11 +123,10 @@
     - machines
 
 - name: Resize qcow2 image
-  loop: "{{ libvirt_machines_create.results | default([]) }}"
+  loop: "{{ libvirt_machines_create.results | default([]) | selectattr('changed') | list }}"
   loop_control:
     label: "{{ item.item.item.0.name }}: {{ item.item.item.1.name }}"
-  when:
-    - item.changed
+  changed_when: true
   ansible.builtin.command: |
     qemu-img resize /var/lib/libvirt/images/{{ item.item.item.1.name }}.qcow2 {{ item.item.item.1.size | upper }}
   tags:
