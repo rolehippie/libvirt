@@ -1,5 +1,29 @@
 # Changelog
 
+## [4.3.0](https://github.com/rolehippie/libvirt/compare/v4.2.0...v4.3.0) (2026-12-15)
+
+* automated release update [skip ci] ([23a217c](https://github.com/rolehippie/libvirt/commit/23a217c8eeaa82d8e874cb7f63a4969b751b50ee))
+* automated release update [skip ci] ([d2c9d7b](https://github.com/rolehippie/libvirt/commit/d2c9d7b9039c9ca53b444486ce5790ae58247b15))
+* automated release update [skip ci] ([650ee3f](https://github.com/rolehippie/libvirt/commit/650ee3fd1f74b24239a98684b30c23c676c5cdad))
+* automated release update [skip ci] ([528dcf8](https://github.com/rolehippie/libvirt/commit/528dcf8e4129d42cf8b0e2f460f7f107489019c1))
+* automated release update [skip ci] ([2148a0e](https://github.com/rolehippie/libvirt/commit/2148a0ecc66264db7a5f12714855c594a1d094a3))
+* automated release update [skip ci] ([a475881](https://github.com/rolehippie/libvirt/commit/a47588168bf77473e90bb8ebe1e3986b150e482f))
+* automated release update [skip ci] ([0a33f04](https://github.com/rolehippie/libvirt/commit/0a33f040ba8b3ed6a5bebbdf582dfe600b559006))
+* automated release update [skip ci] ([b8d582e](https://github.com/rolehippie/libvirt/commit/b8d582e498faecc269b6b7a7780a32f9bf991fcb))
+* automated release update [skip ci] ([ac756bd](https://github.com/rolehippie/libvirt/commit/ac756bd194ccc913db2f86bee35f1c25fbff5f27))
+* automated release update [skip ci] ([3b605a0](https://github.com/rolehippie/libvirt/commit/3b605a009033af157b09d7f13e1006cfd546417a))
+* automated release update [skip ci] ([2b1bec9](https://github.com/rolehippie/libvirt/commit/2b1bec911ea4266a3e5805d77cd3a352982701ed))
+* automated release update [skip ci] ([38e5cd2](https://github.com/rolehippie/libvirt/commit/38e5cd226e1fb0cba81145ac35609bf467452ca6))
+
+### Features
+
+* improve testing behavior ([c06206f](https://github.com/rolehippie/libvirt/commit/c06206f1bce563672eff9da4f8153b94b6144089))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.5.3 ([4b917e0](https://github.com/rolehippie/libvirt/commit/4b917e0674be3466f979a3eb7fa4781e491a69e0))
+* **mise:** update dependency prek to v0.6.1 ([#63](https://github.com/rolehippie/libvirt/issues/63)) ([8914cc3](https://github.com/rolehippie/libvirt/commit/8914cc3ae5fa11ca4b53e57c57b755c7987133d9))
+
 ## [4.2.0](https://github.com/rolehippie/libvirt/compare/v4.1.0...v4.2.0) (2026-09-07)
 
 ### Features
